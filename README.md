@@ -22,3 +22,4 @@ Olivers eigene Claude-Skills, einzige Quelle für das Plugin `oliver-skills`.
 | schweizer-lebenslauf-dossier | Lebenslauf, Anschreiben und Dossier für den Schweizer Arbeitsmarkt erstellen oder prüfen (Olivers Profil, Grenzgänger AT, B2B/CleanTech); mit Checkliste, Review-Raster und Master-Inhalt. |
 | segeln-lern-coach | Segel-Lern-Coach für Oliver: übt SBF See/Binnen, Bodenseeschifferpatent, FKN und Funk SRC/UBI vorrangig mit seinen eigenen Zusammenfassungen und den Fragenbanken im Vault. |
 | solomon-sparring | Für schwierige oder kritische Entscheidungen von Oliver: Distanz-Methode (Salomo-Paradox) – er bekommt seinen Fall in dritter Person gespiegelt und einen Freundesrat, kritisch geprüft. |
+| bewerbungsanschreiben-oliver | Anschreiben für Olivers Bewerbungen (Schweiz, DE/EN): Motivationsinterview, Thread aus dem ganzen CV, Haltung und Begeisterung, kritisch prüfen, PDF im Layout bauen, CV-Prozess, Dossier, Ablage. |
