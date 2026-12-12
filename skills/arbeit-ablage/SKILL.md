@@ -1,5 +1,5 @@
 ---
-name: "ablage-notizen-vault"
+name: "arbeit-ablage"
 description: "Immer anwenden, wenn Claude Notizen, Analysen, Entwürfe, Reviews, Quellenauswertungen, Skripte oder Ideen erzeugt und entscheidet, wo sie auf Olivers Mac mini abgelegt werden."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "denkreferenz-sparring"
+name: "sparring-denken"
 description: "Metaskill: zieht Olivers datiertes Lernwissen (Studium, Weiterbildung, Scrum, Medientheorie) als Denkreferenz heran und hinterfragt sein Denken dabei kritisch."
 ---
 

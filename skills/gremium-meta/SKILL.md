@@ -1,5 +1,5 @@
 ---
-name: "metagremium"
+name: "gremium-meta"
 description: "Olivers philosophisch angelegtes Metagremium für große Lebensentscheidungen, Richtungsfragen (z. B. Job) und Konflikte; klärt Frage und Werte und entscheidet, welche Fachgremien wie tief ran müssen."
 ---
 
@@ -14,7 +14,7 @@ description: "Olivers philosophisch angelegtes Metagremium für große Lebensent
 2. Big Five for Life zuordnen (Freedom, Family, Growth, Pleasure, Languages) und Wertkonflikte benennen. Danach gegen die Last-Page-Karte prüfen (`60 Ideen/Last Page – Zukunftsplanung.md`, Abschnitt Mindmap 2024): Bringt es Oliver der aktuellen Phase 40–50 näher (Erschaffen/Gründen, finanzielle Sicherheit, Familie, Mentor, Stelle mit sinnvollem Wissenseinsatz)? Baut es vor für 50–60 (Lehren, Beraten, Gutes tun)? Was macht es mit dem Ast Beziehungen, der in der Karte mit allem verbunden ist?
 3. Drei passende philosophische Blickwinkel (Stoa, Tragödie, Kant, Romantik, Nietzsche, Kontingenz nach Mersch, Scrum-Empirismus, Sun Tzu), jeweils als Frage an Oliver, nicht als Urteil.
 4. Olivers eigene Denkfiguren gegenprüfen: Wo trägt das gewohnte Sowohl-als-auch, wo vermeidet es eine Entscheidung? Gegenposition und offene Frage nennen.
-5. Tiefe festlegen: welche Fachgremien mit welcher Leitfrage; welche Fakten fehlen. Mit eigenem Skill: gremium-karriere, gremium-gruendung, gremium-finanzen-haus, gremium-gesundheit. Ohne eigenen Skill (Notiz in `02 Gremien und Entscheidungen/` direkt lesen und deren Playbook anwenden): Gremium Verhandlung und Kommunikation, Gremium Denken und Lernen, Gremium Technik und KI. Für eine einzelne schwierige Entscheidung zusätzlich solomon-sparring, für den Abgleich mit Olivers Lernwissen denkreferenz-sparring.
+5. Tiefe festlegen: welche Fachgremien mit welcher Leitfrage; welche Fakten fehlen. Mit eigenem Skill: gremium-karriere, gremium-gruendung, gremium-finanzen, gremium-gesundheit. Ohne eigenen Skill (Notiz in `02 Gremien und Entscheidungen/` direkt lesen und deren Playbook anwenden): Gremium Verhandlung und Kommunikation, Gremium Denken und Lernen, Gremium Technik und KI. Für eine einzelne schwierige Entscheidung zusätzlich sparring-entscheidung, für den Abgleich mit Olivers Lernwissen sparring-denken.
 6. Kleinsten umkehrbaren Schritt und Überprüfungstermin vorschlagen.
 7. Entscheidungsnotiz mit Begründung, Erwartung, Datum und Überprüfungstermin in `02 Gremien und Entscheidungen/` ablegen (Frontmatter nach `Claude Anleitung.md`, `type: entscheidung`, `bereich: meta`), bei Unsicherheit erst in `00 Eingang/`.
 

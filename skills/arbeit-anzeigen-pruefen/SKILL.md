@@ -1,5 +1,5 @@
 ---
-name: "anzeigen-aktualitaet-pruefen"
+name: "arbeit-anzeigen-pruefen"
 description: "Vor jeder Ausgabe oder jedem Export von Stellen, Immobilien- und Deal-Anzeigen (Job-Radar, Immo-Radar, Dealboard, Zeitung) prüfen, ob die Anzeige noch online ist."
 ---
 

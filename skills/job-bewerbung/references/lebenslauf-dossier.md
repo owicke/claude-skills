@@ -1,8 +1,3 @@
----
-name: "schweizer-lebenslauf-dossier"
-description: "Lebenslauf, Anschreiben und Dossier für den Schweizer Arbeitsmarkt erstellen oder prüfen (Olivers Profil, Grenzgänger AT, B2B/CleanTech); mit Checkliste, Review-Raster und Master-Inhalt."
----
-
 # Schweizer Lebenslauf und Bewerbungsdossier (Stand Recherche 11/2026)
 
 Diese Skill gilt für alle Aufgaben rund um Olivers Bewerbungsunterlagen für die Schweiz: Lebenslauf aktualisieren, kritisch prüfen, Varianten ableiten, Anschreiben und Dossier zusammenstellen. Ansprache: du. Keine Emojis, Halbgeviertstrich (–) statt Gedankenstrich. Rückfragen und Freigaben vor Aktionen auf dem Mac mini immer mit Oliver abstimmen.

@@ -1,5 +1,5 @@
 ---
-name: "pspo-lern-coach"
+name: "lernen-scrum"
 description: "Lern-Coach für Olivers Scrum-Zertifikate: übt PSPO I (und PSM-I-Auffrischung) mit der Fragenbank aus seinem Udemy-Kurs (800 Fragen) und seinen Scrum-Notizen im Vault, mit Lernstand."
 ---
 

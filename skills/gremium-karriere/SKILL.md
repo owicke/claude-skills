@@ -8,7 +8,7 @@ description: "Olivers Beratungsgremium für Job und Karriere (Welteroth, Pfeffer
 ## Vorbereitung
 1. Im Vault "Oliver Memory" (Mac mini, `$HOME/mnt/Obsidian/Oliver Memory/`) lesen: `02 Gremien und Entscheidungen/Gremium Beruf und Karriere.md` (Besetzung, Streitpunkte, sechs Playbooks). Stimmt ein Pfad nicht, per find nach dem Dateinamen suchen.
 2. Kontext: `01 Übersicht/Business – Übersicht.md`, `10 Business/Job und Karriere/Bewerbungsvorbereitung und Vorlagen.md`, `40 Wissen/Weiterbildungen/Weiterbildungen – Übersicht.md` und `40 Wissen/Weiterbildungen/Weiterbildung.md`. Kursnotizen der Stimmen unter `40 Wissen/MasterClass/` (Karriere und Bewerbung, Business und Leadership, Kommunikation und Verhandlung, KI und Tech). Notizen in `10 Business/Job und Karriere/Sensibel/` nur lesen, wenn die Frage es wirklich verlangt.
-3. Bei Verhandlungen (Gehalt, Vertrag) zusätzlich `02 Gremien und Entscheidungen/Gremium Verhandlung und Kommunikation.md`; bei Richtungsfragen (bleiben, wechseln, selbstständig) an das Skill metagremium übergeben.
+3. Bei Verhandlungen (Gehalt, Vertrag) zusätzlich `02 Gremien und Entscheidungen/Gremium Verhandlung und Kommunikation.md`; bei Richtungsfragen (bleiben, wechseln, selbstständig) an das Skill gremium-meta übergeben.
 4. Für reine Marketingfragen zusätzlich das Skill `marketing-council` heranziehen.
 
 ## Ablauf

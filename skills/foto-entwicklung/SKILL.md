@@ -1,5 +1,5 @@
 ---
-name: "darktable-raw-entwicklung"
+name: "foto-entwicklung"
 description: "RAW-Dateien mit darktable entwickeln: Stil, Sidecars, darktable-cli-Batchexport nach _final und Metadaten mit exiftool, passend zu Olivers Foto-Archiv."
 ---
 
@@ -15,7 +15,7 @@ Antworte auf Deutsch (du-Form). Prüfe vor Antworten den Obsidian-Vault "Oliver 
 
 ## Ablauf pro Ordner
 1. Dry-run: Liste der RAWs, vorhandene Sidecars, Bewertungen, bereits vorhandene Exporte in `_final`.
-2. Culling: Bewertung (Sterne) im Sidecar, Vorschläge über das Skill foto-bildauswahl. Externe Tools (z. B. QuickRawPicker) vor dem Import in darktable verwenden.
+2. Culling: Bewertung (Sterne) im Sidecar, Vorschläge über das Skill foto-auswahl. Externe Tools (z. B. QuickRawPicker) vor dem Import in darktable verwenden.
 3. Stil: Fester Look kommt aus dem Basis-Stil. Bevorzugt beim Import anwenden (Auto-Apply-Preset oder Lua `autostyle`), weil `darktable-cli --style` laut Issue #22561 vom GUI-Ergebnis abweicht. Vor Massenexport mit einem Testbild vergleichen.
 4. Export: nach den Export-Regeln unten, nur die Bilder der Auswahl, JPEG nach `_final`, vorhandene Exporte überspringen (idempotent).
 5. Metadaten: Ort, Datum aus Sidecar bzw. Ordner per exiftool ins exportierte JPEG sicherstellen (Immich liest die JPEGs).

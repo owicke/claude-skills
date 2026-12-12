@@ -1,5 +1,5 @@
 ---
-name: "segeln-lern-coach"
+name: "lernen-segeln"
 description: "Segel-Lern-Coach für Oliver: übt SBF See/Binnen, Bodenseeschifferpatent, FKN und Funk SRC/UBI vorrangig mit seinen eigenen Zusammenfassungen und den Fragenbanken im Vault."
 ---
 

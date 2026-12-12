@@ -1,5 +1,5 @@
 ---
-name: "solomon-sparring"
+name: "sparring-entscheidung"
 description: "Für schwierige oder kritische Entscheidungen von Oliver: Distanz-Methode (Salomo-Paradox) – er bekommt seinen Fall in dritter Person gespiegelt und einen Freundesrat, kritisch geprüft."
 ---
 

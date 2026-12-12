@@ -1,5 +1,5 @@
 ---
-name: "apple-notizen-auf-mac-mini"
+name: "arbeit-apple-notizen"
 description: "Apple-Notizen auf Olivers Mac mini suchen, ergänzen oder umgliedern: erst Notizen-Werkzeuge, bei Umbau per Computersteuerung, mit Absprache und Prüfung."
 ---
 

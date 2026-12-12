@@ -1,5 +1,5 @@
 ---
-name: foto-bildauswahl
+name: foto-auswahl
 description: "Automatische Bildauswahl (Culling) je Ereignisordner im Foto-Archiv von Oliver: Serien, Belichtung, Schärfe am Autofokuspunkt, Sichtprüfung, Bewertungsvorschlag als CSV und erst nach Freigabe XMP-Rating."
 ---
 

@@ -1,5 +1,5 @@
 ---
-name: "gremium-finanzen-haus"
+name: "gremium-finanzen"
 description: "Olivers Beratungsgremium für Investment und private Finanzen: Geld, Vermögen, Immobilienkauf und Hausprojekt (Dalio, Klarman, Greenblatt, Whitney, Reffkin, Interior-Kurse); bei Anlage-, Kauf- und Planungsfragen nutzen, ohne Anlageberatung."
 ---
 

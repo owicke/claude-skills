@@ -1,11 +1,6 @@
----
-name: "bewerbungsanschreiben-oliver"
-description: "Anschreiben für Olivers Bewerbungen (Schweiz, DE/EN): Motivationsinterview, Thread aus dem ganzen CV, Haltung und Begeisterung, kritisch prüfen, PDF im Layout bauen, CV-Prozess, Dossier, Ablage."
----
-
 # Bewerbungsanschreiben für Oliver
 
-Gilt für jedes neue Anschreiben (Deutsch oder Englisch) und für das ganze Bewerbungspaket (Brief, CV-Varianten, Zeugnis-Dossier). Ergänzt das Skill `schweizer-lebenslauf-dossier` (CV, Dossier, Grenzgänger-Regeln). Dieses Skill ist der eine Ort für: Ablauf in Stufen, Thread und Haltung, kritische Prüfrunde, Copywriting-Methoden, PDF-Bau, CV-Prozess aus dem Leica-Projekt und Ablage. Beim Briefschreiben zusätzlich die Skills `copywriting` und `copy-editing` aufrufen (nach der Faktensammlung, vor dem PDF-Bau). Ansprache: du. Keine Emojis, Halbgeviertstrich statt Gedankenstrich. Mac-mini-Zugriff vorher mit `mac-mini-pruefen` klären, Aktionen dort mit Oliver abstimmen.
+Gilt für jedes neue Anschreiben (Deutsch oder Englisch) und für das ganze Bewerbungspaket (Brief, CV-Varianten, Zeugnis-Dossier). Ergänzt das Skill `job-bewerbung` (CV, Dossier, Grenzgänger-Regeln). Dieses Skill ist der eine Ort für: Ablauf in Stufen, Thread und Haltung, kritische Prüfrunde, Copywriting-Methoden, PDF-Bau, CV-Prozess aus dem Leica-Projekt und Ablage. Beim Briefschreiben zusätzlich die Skills `copywriting` und `copy-editing` aufrufen (nach der Faktensammlung, vor dem PDF-Bau). Ansprache: du. Keine Emojis, Halbgeviertstrich statt Gedankenstrich. Mac-mini-Zugriff vorher mit `arbeit-start` klären, Aktionen dort mit Oliver abstimmen.
 
 Grundregel: Ein Brief, der nur korrekt, belegt und fehlerfrei ist, ist zu wenig. Der erste LLB-Entwurf (04.12.2026) erfüllte alle Regeln und war trotzdem flach: CV-Fakten in Reihenfolge, ohne Thread, ohne Energie. Oliver: "So würde ich mich nicht einstellen." Belegt sein ist die Mindestanforderung, ein Brief muss zusätzlich einen Menschen mit Haltung und Lust auf genau diese Stelle zeigen.
 
