@@ -1,0 +1,11 @@
+{
+  "name": "oliver",
+  "owner": { "name": "Oliver Wicke" },
+  "plugins": [
+    {
+      "name": "oliver-skills",
+      "source": "./",
+      "description": "Olivers eigene Claude-Skills (Gremien, Sparring, Mac mini, Foto-Workflow, Bewerbung, Ablage)."
+    }
+  ]
+}
