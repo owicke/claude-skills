@@ -1,6 +1,6 @@
 ---
 name: "arbeit-ablage"
-description: "Immer anwenden, wenn Claude Notizen, Analysen, Entwürfe, Reviews, Quellenauswertungen, Skripte oder Ideen erzeugt und entscheidet, wo sie auf Olivers Mac mini abgelegt werden."
+description: "Immer anwenden, wenn Claude Notizen, Analysen, Entwürfe, Reviews, Quellenauswertungen, Skripte oder Ideen erzeugt und entscheidet, wo sie auf Olivers Mac mini abgelegt werden – und wenn ein Skill neu angelegt oder geändert wird (Ablage im Repo owicke/claude-skills)."
 ---
 
 # Ablage: Notizen in den Vault, Arbeitsordner bleiben sauber
@@ -27,3 +27,6 @@ Nur das, was Oliver als Ergebnis oder direktes Arbeitsmittel braucht: fertige Do
 
 ## Ausnahme
 Nur wenn Oliver ausdrücklich verlangt, eine Textdatei in einen bestimmten Ordner zu legen, wird sie dort abgelegt. Das ist dann ein Ergebnis, kein Arbeitsnotiz-Ablegen.
+
+## Regel für eigene Skills
+Legt Oliver mit Claude einen neuen Skill an oder ändert einen und sagt das dazu, legt Claude ihn direkt im privaten Repo `owicke/claude-skills` unter `skills/<name>/SKILL.md` ab (Namensschema laut README, Tabelle dort ergänzen), erhöht `version` in `.claude-plugin/plugin.json`, committet und pusht. Der Skill kommt per Marktplatz-Synchronisierung in die App. Keine Skill-Karte und kein Upload zusätzlich, sonst ist er doppelt. Ist das Repo in der Sitzung nicht erreichbar, das sagen statt ihn anderswo zu speichern.
